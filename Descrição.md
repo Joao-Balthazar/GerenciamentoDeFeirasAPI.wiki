@@ -29,3 +29,17 @@ API desenvolvida em .net 6, para o gerenciamento de feiras na cidade de São Pau
 > É gerado um arquivo de log diário, com entradas básicas de acordo com o processo de cada método ou erros.
 
 > Todos os erros estão sendo tratados e retornados para o usuário, com exceção do erro genérico "Erro interno da API." onde a Exception não é enviada para o usuário, mas é gravada no arquivo de log para analise técnica.
+
+### * **_Executando_**
+
+> * _Banco de dados_
+>> para a criação do banco de dados, utilizando o console da aplicação, execute o comando "dotnet ef database update"
+
+>> Obs: para o uso das ferramentas do ef, basta instalar o Entity Framework Core Tools, de acordo com o links a seguir https://docs.microsoft.com/en-us/ef/core/cli/dotnet.
+
+> * Executar a Solution
+>> A aplicação está utilizando o swagger para facilitar a visualização e os testes.
+
+>>![image](https://user-images.githubusercontent.com/111317841/187238980-25a52582-b487-4940-bef0-c25d47f6d9ee.png)
+
+>> Como é mostrado na imagem acima, você tem acesso ao esquema do objeto Feira e acesso a todos os métodos da API, inclusive a possibilidade de efetuar os testes.
